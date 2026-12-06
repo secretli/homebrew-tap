@@ -1,4 +1,4 @@
-# Written by the release workflow of secretli/cli for v0.21.0; changes here are
+# Written by the release workflow of secretli/cli for v0.22.0; changes here are
 # overwritten by the next release. The formula lives in secretli/cli's
 # scripts/homebrew-formula.sh.
 class Secretli < Formula
@@ -8,23 +8,23 @@ class Secretli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/secretli/cli/releases/download/v0.21.0/secretli_v0.21.0_darwin_arm64.tar.gz"
-      sha256 "9212202b0d971ce719d8e2f67a4708b8f626e00a6c68746b8a9ce2472f74b6b0"
+      url "https://github.com/secretli/cli/releases/download/v0.22.0/secretli_v0.22.0_darwin_arm64.tar.gz"
+      sha256 "747537ba3c127fd15a46f5f652762eca4d821fb1502ec01ca6c889f9ab6cc15a"
     end
     on_intel do
-      url "https://github.com/secretli/cli/releases/download/v0.21.0/secretli_v0.21.0_darwin_amd64.tar.gz"
-      sha256 "a1b31001d9eba8b558ff73bbcacf3746162e3de358efce3798c020faefe6845d"
+      url "https://github.com/secretli/cli/releases/download/v0.22.0/secretli_v0.22.0_darwin_amd64.tar.gz"
+      sha256 "24d7cfa2766bfa8a6aefa3837c4fcf4572d3e2f5783449f8babf0d21cebe8b3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/secretli/cli/releases/download/v0.21.0/secretli_v0.21.0_linux_arm64.tar.gz"
-      sha256 "5f8fe327627f2922cf6e8f50d22b696f3cf69326e8e635ea129b3a765b73b855"
+      url "https://github.com/secretli/cli/releases/download/v0.22.0/secretli_v0.22.0_linux_arm64.tar.gz"
+      sha256 "3a399962b06d9318473b11eba2921d77a9df8466279f1794969022e943f031cf"
     end
     on_intel do
-      url "https://github.com/secretli/cli/releases/download/v0.21.0/secretli_v0.21.0_linux_amd64.tar.gz"
-      sha256 "a2d1f926f804cdd4e3ad32b388475db30e605cd833fee63f69cff13c821401b9"
+      url "https://github.com/secretli/cli/releases/download/v0.22.0/secretli_v0.22.0_linux_amd64.tar.gz"
+      sha256 "a5a85d533673aef39240a3e25e34f7dd7defd0f6067f62ea495724bc0edf73ce"
     end
   end
 
