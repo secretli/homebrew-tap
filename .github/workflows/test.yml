@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 15
     steps:
       # Also installs this repository as the tap secretli/tap.
-      - uses: Homebrew/actions/setup-homebrew@8f7ee6bcc045d8ec1a9177445a0ace186f166508 # main
+      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # main
 
       - name: Audit
         run: |
